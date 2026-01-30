@@ -1,0 +1,81 @@
+/* Style for gellery images */
+#gallery{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#main-img{
+    padding-top: 150px;
+    width: 350px;
+    height: 350px;
+}
+
+.book-list{
+    margin-top: 15%;
+    flex: 1;
+}
+
+.book-list ul{
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+}
+
+.book-list li{
+	list-style: none;
+    display: inline-block;
+}
+
+.book-list li:hover{
+    transform: scale(1.1);
+	cursor: pointer;
+}
+
+#book-before{
+    margin-left: 20px;
+}
+
+#book-after{
+    margin-right: 20px;
+}
+
+.book-img{
+    width: 76.2px;
+	height: 114.3px;
+}
+
+/* Style for main section */
+#robert-publications{
+    margin: 30px 14% 10%;
+}
+
+.about-author{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5%;
+}
+
+.author-bio{
+    margin: 0 5%;
+}
+
+#house-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10% 5% 5%;
+}
+
+#house-img{
+    height: 40vh;
+    width: auto;
+}
+
+#house-description{
+    margin-right: 2%;
+}
+
+
+

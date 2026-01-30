@@ -1,0 +1,164 @@
+/* Media query for index.html */
+@media (max-width: 1000px){
+
+    #introduction{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+
+    #quote h2{
+        text-align: center;
+        font-size: 25px !important;
+    }    
+
+    #quote p{
+        font-size: 15px !important;
+    }
+
+    #book-summary section{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center; 
+        margin-left: 8%;
+        margin-right: 8%;
+        padding-top: 8%;    
+        height: auto;
+    }
+
+    #book-summary article{
+        margin-top: 40px;
+        margin-bottom: 40px;
+        text-align: center;
+    }
+
+    .title{
+        text-align: center;
+    }
+    
+    #home-cover{
+        object-fit: contain;
+    }
+
+    .book-cover{
+        object-fit: contain;
+    }
+
+    #quote{
+        margin-top: 30px;
+        margin-left: 0;
+    }
+
+    #menu li{
+        display: none;
+    }
+
+    #menu-icon{
+        display: block;
+    }
+
+    #nothing{
+        display: block;
+    }
+}
+
+@media (max-width: 650px){
+
+    h1{
+        font-size: calc(50px*0.9);
+    }
+
+    #menu-icon{
+        font-size: calc(30px*0.9);
+        margin-right: 70px;
+    }
+}
+
+@media (max-width: 580px){
+
+    h1{
+        font-size: calc(50px*0.8);
+    }
+
+    #menu-icon{
+        font-size: calc(30px*0.8);
+        margin-right: 60px;
+    }
+}
+
+@media (max-width: 530px){
+
+    h1 a{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        padding-left: 40px;
+        padding-right: 40px;
+    }  
+
+    #menu-icon{
+        margin-right: 50px;
+    }   
+}
+
+/* Media query for about.html */
+@media (max-width: 1230px){
+
+    .book-list{
+        display: none;
+    }
+}
+
+@media (max-width: 1000px){
+
+    .about-author{
+        flex-direction: column;
+    }
+
+    #reverse-position{
+        flex-direction: column-reverse;
+    }
+    
+    .author-bio{
+        line-height: 35px;
+        margin-top: 7%;
+    }
+}
+
+@media (max-width: 550px){
+
+    #house-container{
+        flex-direction: column-reverse;
+    }
+
+    #house-description{
+        margin-top: 7%;
+    }
+}
+
+/* Media query for buy.html */
+@media (max-width: 1000px){
+    
+    #price-calculator{
+        text-align: center;
+    }
+    
+    .button{
+        margin: 0 auto;
+    }
+
+    #total{
+        justify-content: center;
+    }
+}
+
+@media (max-width: 500px){
+    
+    #total{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}

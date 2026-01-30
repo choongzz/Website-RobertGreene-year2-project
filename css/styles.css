@@ -1,0 +1,219 @@
+/* set the default margin and padding to 0 */
+*{
+	margin: 0;
+	padding: 0;
+}
+
+/* smoothen the scroll animation in the page */
+html{
+	scroll-behavior: smooth;
+}
+
+/* style for navigation bar */
+#box{
+	position: fixed;
+}
+
+header{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 100vw;
+	height: 70px;
+	padding: 30px;
+}
+
+/* Only need it for media query */
+#nothing{
+	display: none;
+}
+
+h1{
+	margin-left: 8%;
+}
+
+#menu li{
+	display: inline;
+	list-style: none;
+	margin-right: 20px;
+	padding: 5px;
+}
+
+#menu li:last-child{  
+	margin-right: 100px;
+}
+
+a{
+	text-decoration: none;
+	color: inherit;
+}
+
+#menu li:hover{
+	border-bottom: 1.5px solid; 
+	cursor: pointer;
+}
+
+#menu-icon{
+	display: none;
+	text-decoration: none;
+	margin-right: 80px;
+	margin-top: 10px;
+}
+
+#menu-icon:hover{
+	transform: scale(1.1);
+	cursor: pointer;
+}
+
+/* style for menu icon dropdown */
+#menu-dropdown{
+	display: none; 
+}
+
+#menu-dropdown ul{
+	padding-bottom: 40px;
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	margin-left: 5%;
+	margin-right: 5%;
+}
+
+#menu-dropdown li{
+	display: inline;
+	list-style: none;
+}
+
+#menu-dropdown li:hover{
+	border-bottom: 1.5px solid; 
+}
+
+/* style for book menu dropdown */
+#book-dropdown{
+	display: none;
+}
+
+.book-menu{
+	max-width: 100%;
+	width: 100%;
+	height: auto;
+}
+
+.book-menu:hover{
+	transform: scale(1.1);
+	cursor: pointer;
+}
+
+#book-dropdown ul{
+	padding-bottom: 20px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+#book-dropdown li{
+	display: inline-block;
+	list-style: none;
+	width: 76.2px;
+	height: 114.3px;
+	padding-left: 5px;
+	padding-right: 5px;
+}
+
+#book-dropdown ul:first-child{
+	margin-left: 15%;
+}
+
+#book-dropdown ul:last-child{
+	margin-right: 15%;
+}
+
+/* style for introduction section */
+#introduction{
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+}
+
+#home-cover{
+	max-width: 100%;
+	width: auto;
+	height: 75vh;
+	margin-left: 10%;
+	margin-top: 150px;
+	margin-right: 5%;
+}
+
+#quote{
+	text-align: right;
+	margin-left: 5%;
+	margin-top: 10%;
+}
+
+/* style for "Books" subtitle */
+#books{
+	margin: 150px auto 50px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+#books::before,
+#books::after {
+    content: '';
+	flex-grow: 1; 
+    height: 5px; 
+    margin-left: 70px;
+	margin-right: 70px;
+}
+
+/* style for main section */
+#book-summary section{
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	height: 100vh;
+}
+
+.book-cover{
+	margin: 5%;
+	margin-top: 10%;
+	max-width: 100%;
+	height: auto;
+}
+
+#book-summary article{
+	text-align: justify;
+	max-width: 800px;
+	margin-right: 3%;
+	margin-top: 5%;
+}
+
+.summary{
+	margin-top: 20px;
+}
+
+/* style for footer */
+footer{
+	padding: 50px;
+	text-align: center;
+}
+
+#icon{
+    margin-top: 20px;
+}
+
+#icon li{
+    list-style: none;
+    display: inline;
+    padding: 5px;
+}
+
+#icon li a i:hover{
+	transform: scale(1.5);
+}
+
+
+  
+
+

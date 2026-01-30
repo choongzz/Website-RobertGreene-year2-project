@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+/* set variables for fonts and colours */
+:root{
+	--color-background: #F0EDE5;
+	--color-box: #405D7D;
+	--color-font1: #FAFAF8;
+	--color-font2: #9D7A78;
+
+	--heading-font-family: "Playfair Display", serif;
+	--subheading-font-family: "Lora", serif;
+	--content-font-family: "Merriweather", serif;
+}
+
+/* default webpage colours */
+body{
+	background-color:var(--color-background);
+	color: var(--color-font2);
+}
+
+header{
+	background-color: var(--color-box);
+	color: var(--color-font1);
+	font-family: var(--heading-font-family);
+}
+
+#menu li{
+	font-size: 15px;
+	font-style: italic;
+	font-weight: 500;
+	text-transform: uppercase;
+}
+
+#menu-dropdown{
+	font-size: 20px;
+	font-style: italic;
+	font-weight: 500;
+	text-transform: uppercase;
+	color: var(--color-font1);
+	background-color: var(--color-box);
+}
+
+#menu-icon{
+	font-size: 30px;
+}
+
+#book-dropdown{
+	background-color: var(--color-box);
+}
+
+h1{	
+	font-size: 50px;
+	font-family: var(--heading-font-family);
+	font-weight: 900;
+	font-style: normal;
+	letter-spacing: 2px;
+}
+
+#quote h2{
+	font-size: 40px;
+	font-family: var(--subheading-font-family);
+	font-weight: 600;
+	font-style: italic;
+}
+
+#quote p{
+	font-size: 22px;
+	font-style: italic;
+}
+
+#books{		
+	font-size: 50px;
+	font-family: var(--heading-font-family);
+	font-weight: 900;
+	font-style: normal;
+}
+
+#books::before,
+#books::after{
+	background-color: var(--color-box);
+}
+
+.title{
+	font-size: 30px;
+	font-family: var(--subheading-font-family);
+	font-weight: 900;
+	font-style: normal;
+}
+
+.summary{
+	font-size: 21px;
+	font-weight: 450;
+	font-family: var(--content-font-family);
+	font-style: italic;
+	line-height: 32px;
+}
+
+footer{
+	background-color: var(--color-box);
+	color: var(--color-font1);
+}
+
+#icon li{
+	font-size: 15px;
+}
+
+/* Style for about.html page */
+#robert-publications{
+	font-size: 20px;
+	font-weight: 650;
+	font-family: var(--subheading-font-family);
+	font-style: italic;
+	line-height: 35px;
+	text-align: center;
+}
+
+.author-bio{
+	font-size: 21px;
+	font-weight: 500;
+	font-family: var(--content-font-family);
+	font-style: italic;
+	line-height: 30px;
+	text-align: justify;
+}
+
+#extra-line-height{
+	line-height: 35px;
+}
+
+#house-description{
+	font-size: 20px;
+	font-weight: 500;
+	font-family: var(--subheading-font-family);
+	font-style: italic;
+	line-height: 35px;
+	text-align: center;
+}
+
+/* Style for buy.html page */
+#price-calculator{
+	font-size: 60px;
+	font-weight: 700;
+	font-family: var(--subheading-font-family);
+	font-style: normal;
+}
+
+#book-selection h2{
+	font-size: 24px;
+	font-family: var(--subheading-font-family);
+	font-weight: 900;
+	font-style: normal;
+}
+
+.price{
+	font-size: 20px;
+	font-weight: 400;
+	font-family: var(--content-font-family);
+	font-style: italic;
+}
+
+.button{
+	font-size: 20px;
+	font-weight: 400;
+	font-family: var(--content-font-family);
+}
+
+#total-book, #total-price{
+	font-weight: 700;
+	font-size: 25px;
+	font-family: var(--subheading-font-family);
+	font-style: normal;
+}
+
+#book-price, #book-amount, #euro-sign{
+	font-style: italic;
+	font-size: 40px;
+	font-family: var(--heading-font-family);
+	font-weight: 400;
+}
+
+.link-hover{
+	font-family: var(--content-font-family);	
+	font-size: 22px;
+	font-weight: 700;
+}
+
+.link-button{
+	font-family: var(--content-font-family);
+	background-color: var(--color-box);
+	color: var(--color-font1);
+	font-size: 18px;
+	font-weight: 700;
+}
+
+#book-link{
+	font-family: var(--heading-font-family);
+	font-size: 30px;
+	font-style: italic;
+	font-weight: 400;
+	text-align: center;
+}
+
+
+
+
